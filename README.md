@@ -1,6 +1,6 @@
 ## Hi, I'm Itai
 
-Electrical engineering at Tel Aviv University. I build software around problems I actually run into: a planner for my degree, a running coach for my first 10 km, a scout for Tel Aviv rentals. Several of these are in real use by me and my friends.
+Electrical engineering student at Tel Aviv University. I build software around problems I actually run into: a planner for my degree, a running coach for my first 10 km, a scout for Tel Aviv rentals. Several of these are in real use by me and my friends.
 
 **Stack I use most:** TypeScript · JavaScript · Python · React / Next.js · React Native (Expo) · Node.js · Postgres · Vercel · Supabase · Claude and Gemini APIs · MCP · Godot
 
