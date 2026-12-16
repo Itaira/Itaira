@@ -16,9 +16,9 @@ shows it while that repo is **public**).
 
 | Repo | Visibility | Local folder |
 |---|---|---|
-| moodle-plus | featured | `moodle-organizer/` (GitHub `main` = `feat/whats-new`) |
+| moodle-plus | featured (clean copy; working repo `moodle-plus-dev`, private) | `moodle-organizer/` |
 | EngineeratioN | featured | `engineeration/` |
-| algopal | featured | `auto-invest/` |
+| algopal | featured (clean copy; working repo `algopal-dev`, private) | `auto-invest/` |
 | catchfinder | featured | `catch-finder/` |
 | ketzev | featured | `Trainer/` (GitHub `main` = `immersive-redesign`) |
 | maple-flips | featured | `maple-flips/` |
@@ -27,6 +27,15 @@ shows it while that repo is **public**).
 | mr-sunday | featured | `indie-game/mr-sunday/` (local and GitHub `main` have diverged) |
 | 3DPlanner, clausewise, auto-site-gen, tauy, ravivlaw, toolbox | private | |
 | apartment-bot, tripmap, raviv-law-elevate, task-scribe-planner-ai, Nudge, resume-site, project | private + archived | |
+
+## Before publishing (2026-12-17): what was removed
+
+- **moodle-plus** and **algopal** on GitHub are cleaned public copies; the working repos are the private
+  `moodle-plus-dev` and `algopal-dev`. Each project's own `docs/main.md` explains how its copy is made.
+- **EngineeratioN** and **ketzev** histories were rewritten to remove personal details, and their author e-mail was set
+  to the GitHub no-reply address.
+- **tar-telavivrental** stays private (it holds other people's posts).
+- The profile's Moodle+ thumbnail is the landing page (`assets/moodle-plus.jpg`).
 
 ## Writing rules for the READMEs
 

@@ -42,7 +42,7 @@ Every morning a scheduled job writes a short, interactive EE lesson matched to m
 
 **[Algopal](https://github.com/Itaira/algopal)**: agent-run paper trading, with honest research
 
-Fifteen strategy bots run under a manager agent with stop-losses and a portfolio circuit breaker. The research log tests insider buying, analyst ratings, ML ranking, intraday strategies and leverage over up to 32 years of data, and documents why most of them don't beat the index.
+Fourteen strategy bots run under a manager agent with stop-losses and a portfolio circuit breaker. The research log tests insider buying, analyst ratings, ML ranking, intraday strategies and leverage over up to 32 years of data, and documents why most of them don't beat the index.
 
 <sub>Python · FastAPI · pandas · GARCH · LightGBM · React dashboard</sub>
 
